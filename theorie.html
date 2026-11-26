@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>La Théorie - Comment faire un site internet</title>
+
+   
+   <style>
+     body {
+     color: rgb(11, 1, 1);
+     background-color: rgb(239, 81, 81);
+     font-family: Arial, sans-serif;
+     padding: 20px;
+     max-width: 900px;
+     margin: 0 auto;
+        }
+
+     h1, h2 {
+     color: rgb(11, 1, 1);
+     text-align: center;
+     background-color: rgb(255, 255, 255);
+     border: 2px solid black;
+     padding: 15px;
+     margin-top: 30px;
+        }
+
+     li {
+     font-size: 20px;
+     line-height: 1.6;
+     margin-bottom: 15px;
+        }
+
+     .bouton-tuto {
+     display: inline-block;
+     background-color: black;
+     color: white;
+     text-decoration: none;
+     padding: 10px 20px;
+     border-radius: 5px;
+     font-size: 18px;
+        }
+
+     .bouton-tuto:hover {
+     background-color: white;
+     color: black;
+     border: 2px solid black;}
+            
+     .ligne-exemple {display: flex; 
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 30px;}
+
+     .boite-code{
+     background-color: black;
+     color : #f9f9f9;
+     padding: 10px 15px;            
+     border-radius: 5px;           
+     font-family: monospace;            
+     font-size: 18px;                   
+                }
+    .boite-resultat {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Bouton pour revenir à la première page -->
+    <a href="index.html" class="bouton-tuto">← Retour à l'accueil</a>
+    
+
+    <!-- la théorie bases du HTML -->
+    <h1>La théorie : Les bases du HTML</h1>
+    <li>
+         <strong>1. La structure de base :</strong> Toute page web commence par une balise <code>&lt;html&gt;</code> et se divise en deux parties : <code>&lt;head&gt;</code> (les réglages invisibles comme le titre de l'onglet et aussi le CSS) et <code>&lt;body&gt;</code> (tout ce qui s'affiche à l'écran comme le HTML).
+         <ul> <img src="structure.png" alt="Structure d'une page HTML"> </ul>
+    </li>
+    <li><!-- balises -->
+        <strong>Les balises :</strong> pour les balises il faut des balises ouvrantes et des balises fermantes, des exemples ci dessous(il y a un lien pour le reste des balises). 
+
+<!-- exemple n°1 de balise -->   
+  <div class="ligne-exemple">
+   <strong><span  class="boite-code"> &lt;p&gt;un paragraphe&lt;/p&gt;</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat">un paragraphe</span></strong>
+</div>
+
+<!-- exemple n°2 de balise --> 
+<div class="ligne-exemple">
+   <strong><span  class="boite-code"> &lt;h1&gt;un titre&lt;/h1&gt;</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat">un titre</span></strong>
+</div>
+
+<!-- exemple n°3 de balise --> 
+<div class="ligne-exemple">
+   <strong><span  class="boite-code"> &lt;li&gt;une ligne&lt;/li&gt;</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat">une ligne</span></strong>
+</div>
+
+
+<!-- exemple n°4 de balise --> 
+ <div class="ligne-exemple">
+   <strong><span  class="boite-code"> &lt;h2&gt;un sous titre&lt;/h2&gt;</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat">un sous titre</span></strong>
+</div>
+
+
+   <!-- exemple n°5 de balise --> 
+    <div class="ligne-exemple">
+<strong><span  class="boite-code"> &lt;a href="..."&gt;Cliquer ici&lt;/a&gt;</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat">...= lien, cliquer ici</span></strong>
+</div>
+
+   <a href="https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements" target="_blank" rel="noopener noreferrer">Cliquer ici</a>
+
+<h1>les bases du CSS</h1>
+
+<li>Pour le CSS il faut aussi des balises, mais elles sont utilisées pour styler les éléments HTML.
+   Le bouton ammene sur une liste de vocabulaire  
+</li>
+
+<!-- exemple n°1 de balise --> 
+<div class="ligne-exemple">
+   <strong><span class="boite-code">color: red;</span></strong>
+    <span>➔</span>
+    <strong><span class="boite-resultat" style="color: red;">Texte en rouge</span></strong>
+   </div>
+   
+   <!-- exemple n°2 de balise -->
+    <div class="ligne-exemple">
+      <strong><span class="boite-code">background-color: blue;</span></strong>
+       <span>➔</span>
+       <strong><span class="boite-resultat" style="background-color: blue; color: white;">fond en bleu</span></strong>
+    </div>
+
+     <!-- exemple n°3 de balise --> 
+    <div class="ligne-exemple">
+      <strong><span class="boite-code">font-size: 20px;</span></strong>
+       <span>➔</span>
+       <strong><span class="boite-resultat" style="font-size: 20px;">pour agrandir le texte de 20 pixels</span></strong>
+    </div>
+
+  <!-- exemple n°4 de balise -->
+   <div class="ligne-exemple">
+      <strong><span class="boite-code">border-radius: 10px;</span></strong>
+       <span>➔</span>
+    <strong><span class="boite-resultat" style="border-radius: 20px;">Coins arrondis</span></strong>
+   </div> 
+
+     <!-- exemple n°5 de balise -->
+      <div class="ligne-exemple">
+<strong><span class="boite-code"> padding: 15px</span></strong>
+ <span>➔</span>
+   <strong><span class="boite-resultat" style="padding: 15px;">pour agrendir la forme de 15 pixels</span></strong>
+</div>
+<div> <a href="vocabulaire.html" class="bouton-tuto">Vocabulaire CSS</a>
+</div>
+<h1>les bases du javascript (facultatif)</h1>
+
+
+<li>
+    <strong>À quoi ça sert ?</strong> Contrairement au HTML (la structure) et au CSS (la décoration), le JavaScript n'est pas obligatoire pour créer un site. Il sert uniquement à rendre la page interactive (réagir aux clics, afficher des alertes, vérifier un formulaire...).
+</li>
+
+<li>
+    <strong>Comment l'ajouter ?</strong> On écrit le code à l'intérieur d'une balise <code>&lt;script&gt;</code>, généralement placée tout en bas du <code>&lt;body&gt;</code>.
+</li>
+
+<!-- Exemple n°1 : les variables -->
+<div class="ligne-exemple">
+    <strong><span class="boite-code">let age = 15;</span></strong>
+    <span>➔</span>
+    <strong><span class="boite-resultat">une variables (une boite qui gardes des infos) </span></strong>
+</div>
+
+<!-- Exemple n°2 : Les conditions -->
+<div class="ligne-exemple">
+    <strong><span class="boite-code">if (age >= 18) { ... }</span></strong>
+    <span>➔</span>
+    <strong><span class="boite-resultat">Une condition (faire une action « si »...)</span></strong>
+</div>
+
+<!-- Exemple n°3 : Les fonctions -->
+<div class="ligne-exemple">
+    <strong><span class="boite-code">function saluer() { ... }</span></strong>
+    <span>➔</span>
+    <strong><span class="boite-resultat">Une fonction (une action réutilisable)</span></strong>
+</div>
+
+<!-- Exemple n°4 : Sélectionner un élément HTML -->
+<div class="ligne-exemple">
+    <strong><span class="boite-code">document.querySelector("h1")</span></strong>
+    <span>➔</span>
+    <strong><span class="boite-resultat">Attrape un élément HTML pour le modifier</span></strong>
+</div>
+<li>pour ceux qui s'interesse au javascript il y a un lien ci dessous </li>
+<a href="https://fr.javascript.info/"target="_blank" rel="noopener noreferrer">Cliquer ici</a>
+<a href="pratique.html" class="bouton-tuto">Passer à la pratique</a>
+
+</body>
+</html>

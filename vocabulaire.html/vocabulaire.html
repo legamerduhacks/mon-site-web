@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vocabulaire CSS - Comment faire un site internet</title>
+
+    <style>
+        body {
+            color: #111111;
+            background-color: #e05656;
+            font-family: Arial, sans-serif;
+            padding: 30px 20px 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1, h2 {
+            color: #111111;
+            text-align: center;
+            background-color: #ffffff;
+            border: 3px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .carte-lecon {
+            background-color: #ffffff;
+            border: 3px solid black;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            font-size: 19px;
+            line-height: 1.8;
+        }
+
+        .carte-lecon li {
+            margin-bottom: 12px;
+        }
+
+        code {
+            background-color: #1e1e1e;
+            color: #569cd6;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 17px;
+        }
+
+        .bouton-tuto {
+            display: inline-block;
+            background-color: black;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .bouton-tuto:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bouton retour vers la théorie -->
+    <a href="../theorie.html" class="bouton-tuto">← Retour à la théorie</a>
+
+    <h1>Le Dictionnaire CSS pour débutants</h1>
+
+    <!-- 1. LE TEXTE -->
+    <h2>1. Décorer le texte</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>color: red;</code> ➔ Change la couleur des lettres (nom en anglais ou code couleur).</li>
+            <li><code>font-size: 20px;</code> ➔ Change la taille du texte en pixels.</li>
+            <li><code>font-family: Arial;</code> ➔ Change la police d'écriture (Arial, Verdana, Georgia...).</li>
+            <li><code>font-weight: bold;</code> ➔ Met le texte en <strong>gras</strong> (ou <code>normal</code> pour l'enlever).</li>
+            <li><code>font-style: italic;</code> ➔ Met le texte en <em>italique</em>.</li>
+            <li><code>text-align: center;</code> ➔ Aligne le texte : <code>left</code> (gauche), <code>center</code> (centre), <code>right</code> (droite).</li>
+            <li><code>text-decoration: none;</code> ➔ Enlève le soulignement d'un lien (ou <code>underline</code> pour souligner).</li>
+            <li><code>line-height: 1.6;</code> ➔ Règle l'espace vertical entre les lignes d'un paragraphe.</li>
+        </ul>
+    </div>
+
+    <!-- 2. LES COULEURS ET FONDS -->
+    <h2>2. Les couleurs et arrière-plans</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>background-color: black;</code> ➔ Met une couleur de fond derrière un élément ou toute la page.</li>
+            <li><code>background-image: url("photo.jpg");</code> ➔ Met une image en arrière-plan.</li>
+            <li><code>opacity: 0.5;</code> ➔ Rend un élément transparent (de <code>0</code> invisible à <code>1</code> normal).</li>
+        </ul>
+    </div>
+
+    <!-- 3. LES BORDURES ET FORMES -->
+    <h2>3. Les cadres, bordures et ombres</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>border: 2px solid black;</code> ➔ Dessine un cadre (épaisseur + style + couleur).</li>
+            <li><code>border-radius: 10px;</code> ➔ Arrondit les angles d'une boîte ou d'un bouton (<code>50%</code> fait un cercle).</li>
+            <li><code>box-shadow: 0 4px 10px black;</code> ➔ Ajoute une ombre portée sous une boîte.</li>
+        </ul>
+    </div>
+
+    <!-- 4. LES TAILLES ET ESPACES -->
+    <h2>4. Les tailles et les espaces</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>width: 500px;</code> ➔ Règle la largeur d'un élément (en pixels <code>px</code> ou en pourcentage <code>%</code>).</li>
+            <li><code>height: 200px;</code> ➔ Règle la hauteur d'un élément.</li>
+            <li><code>max-width: 900px;</code> ➔ Fixe une largeur maximum pour éviter que le texte soit trop large sur grand écran.</li>
+            <li><code>padding: 20px;</code> ➔ Ajoute de l'espace <strong>à l'intérieur</strong> de la boîte (autour du texte).</li>
+            <li><code>margin: 20px;</code> ➔ Ajoute de l'espace <strong>à l'extérieur</strong> de la boîte (pour l'écarter des autres).</li>
+            <li><code>margin: 0 auto;</code> ➔ L'astuce magique pour centrer un bloc au milieu de l'écran.</li>
+        </ul>
+    </div>
+
+    <!-- 5. L'ALIGNEMENT ET LA DISPOSITION -->
+    <h2>5. Placer les éléments côte à côte</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>display: inline-block;</code> ➔ Permet à un lien <code>&lt;a&gt;</code> d'avoir des vraies marges et une taille de bouton.</li>
+            <li><code>display: flex;</code> ➔ Aligne plusieurs éléments côte à côte sur la même ligne.</li>
+            <li><code>gap: 15px;</code> ➔ Ajoute un espace régulier entre des éléments alignés avec <code>flex</code>.</li>
+            <li><code>align-items: center;</code> ➔ Aligne verticalement au milieu des éléments placés côte à côte.</li>
+        </ul>
+    </div>
+
+    <!-- 6. LES EFFETS AU SURVOL -->
+    <h2>6. Les effets interactifs simples</h2>
+    <div class="carte-lecon">
+        <ul>
+            <li><code>:hover</code> ➔ À coller après un nom (ex: <code>.bouton:hover</code>) pour changer le style quand la souris passe dessus.</li>
+            <li><code>cursor: pointer;</code> ➔ Transforme la flèche de la souris en petite main cliquable au survol.</li>
+        </ul>
+    </div>
+
+
+</body>
+</html>
